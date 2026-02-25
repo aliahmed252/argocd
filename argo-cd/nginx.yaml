@@ -6,7 +6,7 @@ metadata:
 spec:
     project: default
     source:
-        repoURL: 'https://gitlab.com/mohamedds/argocd02.git'
+        repoURL: 'https://github.com/aliahmed252/argocd.git'
         path: mainifests
         targetRevision: main
     destination:
